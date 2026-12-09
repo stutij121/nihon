@@ -1,0 +1,843 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nihon — Twilight Sakura Interactive Guide</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="74b757adfd65460a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sakura-glow': '#E878A2',
+        'lantern-amber': '#EFBF73',
+        'light-primary': '#9D3C64',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E878A2',
+        'light-on-primary-container': '#660D38',
+        'light-secondary': '#6350AB',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B19DFF',
+        'light-on-secondary-container': '#432F89',
+        'light-tertiary': '#7C5816',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C1954E',
+        'light-on-tertiary-container': '#482F00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF7FF',
+        'light-on-background': '#1D1830',
+        'light-surface': '#FDF7FF',
+        'light-surface-dim': '#DED5F7',
+        'light-surface-bright': '#FDF7FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F1FF',
+        'light-surface-container': '#F2EBFF',
+        'light-surface-container-high': '#ECE4FF',
+        'light-surface-container-highest': '#E7DEFF',
+        'light-on-surface': '#1D1830',
+        'light-surface-variant': '#F6DCE2',
+        'light-on-surface-variant': '#544247',
+        'light-outline': '#877277',
+        'light-outline-variant': '#D9C0C6',
+        'light-inverse-surface': '#322D46',
+        'light-inverse-on-surface': '#F5EEFF',
+        'light-inverse-primary': '#FFB0CA',
+        'dark-primary': '#FFB0CA',
+        'dark-on-primary': '#610935',
+        'dark-primary-container': '#E878A2',
+        'dark-on-primary-container': '#660D38',
+        'dark-secondary': '#CCBEFF',
+        'dark-on-secondary': '#341D79',
+        'dark-secondary-container': '#4D3994',
+        'dark-on-secondary-container': '#BEADFF',
+        'dark-tertiary': '#EFBF73',
+        'dark-on-tertiary': '#432C00',
+        'dark-tertiary-container': '#C1954E',
+        'dark-on-tertiary-container': '#482F00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#151028',
+        'dark-on-background': '#E7DEFF',
+        'dark-surface': '#151028',
+        'dark-surface-dim': '#151028',
+        'dark-surface-bright': '#3B3650',
+        'dark-surface-container-lowest': '#0F0A22',
+        'dark-surface-container-low': '#1D1830',
+        'dark-surface-container': '#211C34',
+        'dark-surface-container-high': '#2C263F',
+        'dark-surface-container-highest': '#37314B',
+        'dark-on-surface': '#E7DEFF',
+        'dark-surface-variant': '#544247',
+        'dark-on-surface-variant': '#D9C0C6',
+        'dark-outline': '#A28B91',
+        'dark-outline-variant': '#544247',
+        'dark-inverse-surface': '#E7DEFF',
+        'dark-inverse-on-surface': '#322D46',
+        'dark-inverse-primary': '#9D3C64',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    @keyframes sakuraDrift {
+      0% { transform: translateY(-10%) translateX(0) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.75; }
+      85% { opacity: 0.75; }
+      100% { transform: translateY(110%) translateX(48px) rotate(160deg); opacity: 0; }
+    }
+    .petal-drift {
+      animation: sakuraDrift 11s linear infinite;
+    }
+    @keyframes fireflyFloat {
+      0%, 100% { transform: translate(0px, 0px) scale(0.85); opacity: 0.25; }
+      35% { transform: translate(18px, -24px) scale(1.15); opacity: 0.95; }
+      70% { transform: translate(-14px, -42px) scale(1); opacity: 0.6; }
+    }
+    .firefly {
+      border-radius: 9999px;
+      background-color: #EFBF73;
+      box-shadow: 0 0 10px 3px rgba(239, 191, 115, 0.65);
+      animation: fireflyFloat 7s ease-in-out infinite;
+    }
+    .firefly-sakura {
+      background-color: #FFB0CA;
+      box-shadow: 0 0 10px 3px rgba(255, 176, 202, 0.55);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .petal-drift, .firefly { animation: none; opacity: 0.45; }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <div class="min-h-[1024px] flex flex-col relative" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Ambient Glowing Fireflies (Hotaru) Across Every Section -->
+    <div class="pointer-events-none fixed inset-0 z-30 overflow-hidden" aria-hidden="true">
+      <span class="firefly absolute top-[12%] left-[8%] w-1.5 h-1.5" style="animation-duration: 6.5s; animation-delay: -1s;"></span>
+      <span class="firefly absolute top-[22%] left-[26%] w-2 h-2" style="animation-duration: 8.2s; animation-delay: -3.2s;"></span>
+      <span class="firefly firefly-sakura absolute top-[16%] left-[48%] w-1.5 h-1.5" style="animation-duration: 7.4s; animation-delay: -2.1s;"></span>
+      <span class="firefly absolute top-[14%] left-[74%] w-2 h-2" style="animation-duration: 9s; animation-delay: -4.5s;"></span>
+      <span class="firefly absolute top-[28%] left-[88%] w-1.5 h-1.5" style="animation-duration: 6.8s; animation-delay: -0.7s;"></span>
+      <span class="firefly firefly-sakura absolute top-[38%] left-[14%] w-2 h-2" style="animation-duration: 8.6s; animation-delay: -5s;"></span>
+      <span class="firefly absolute top-[44%] left-[41%] w-1.5 h-1.5" style="animation-duration: 7.1s; animation-delay: -1.8s;"></span>
+      <span class="firefly absolute top-[41%] left-[67%] w-2 h-2" style="animation-duration: 9.4s; animation-delay: -3.9s;"></span>
+      <span class="firefly absolute top-[54%] left-[82%] w-1.5 h-1.5" style="animation-duration: 6.2s; animation-delay: -2.7s;"></span>
+      <span class="firefly firefly-sakura absolute top-[62%] left-[22%] w-1.5 h-1.5" style="animation-duration: 8s; animation-delay: -4.1s;"></span>
+      <span class="firefly absolute top-[66%] left-[55%] w-2 h-2" style="animation-duration: 7.7s; animation-delay: -0.4s;"></span>
+      <span class="firefly absolute top-[74%] left-[10%] w-2 h-2" style="animation-duration: 8.9s; animation-delay: -6.2s;"></span>
+      <span class="firefly firefly-sakura absolute top-[78%] left-[37%] w-1.5 h-1.5" style="animation-duration: 6.9s; animation-delay: -2.4s;"></span>
+      <span class="firefly absolute top-[82%] left-[71%] w-1.5 h-1.5" style="animation-duration: 7.5s; animation-delay: -5.3s;"></span>
+      <span class="firefly absolute top-[88%] left-[91%] w-2 h-2" style="animation-duration: 8.4s; animation-delay: -1.2s;"></span>
+      <span class="firefly absolute top-[92%] left-[49%] w-1.5 h-1.5" style="animation-duration: 6.6s; animation-delay: -3.6s;"></span>
+    </div>
+
+    <!-- Top Floating Navigation -->
+    <header class="sticky top-0 z-40 border-b border-dark-outline-variant/40 bg-dark-surface-container-lowest/90">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="#hero" class="inline-flex items-center gap-gutter-sm text-dark-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary rounded-sm">
+          <span class="font-headline text-headline-md tracking-wide" data-design-text-token="headline-md">NIHON</span>
+          <span class="font-body text-label-sm text-dark-primary" data-design-text-token="label-sm">日本</span>
+        </a>
+
+        <nav aria-label="Primary sections" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#dishes" class="text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Dishes</a>
+          <a href="#tourism" class="text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Tourism</a>
+          <a href="#history" class="text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">History &amp; People</a>
+          <a href="#festivals" class="text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Festivals</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="openPlannerModal()" class="inline-flex items-center justify-center rounded-full border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface px-gutter-lg py-2.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-highest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary">
+            <span data-design-text-token="label-lg">Seasonal Guide</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- Hero Section (Inspired by Twilight Traveler & Sunset Mountain Reference) -->
+      <section id="hero" class="relative overflow-hidden bg-dark-surface-container-lowest min-h-[600px] md:min-h-[680px] flex items-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3rVwc_wQyITvvQGQyXCu6W5hn76s71cwFssTUVPsxvCYdjciRSkIGL_vIY0_qBWDpQMTC7KOBzt89BNWDAYo_QtHeXvrTBrD1lm32XVaRq27jx5H_3wXKHXlKJTimVAomefQ3dODn5s6hoGeWN3CIxmEdLpGsRO0Ujr-vxiqfmbqbxxL94bDCaKo9fgBB4edXfX-koVlL1WfDSRlNwqoKTE6VCgQ89C8le18gptvh9BqT9OKLgqZoNXk3qIY" alt="Twilight illustration of a Japanese traveler in a woven straw hat overlooking a golden mountain peak, calm lake, and flying cranes" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="fdfc352d53d7df68===../../images/hero_japan_traveler.jpg">
+        <!-- Left-Weighted Twilight Scrim Keeping the Right Vista Unobstructed -->
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-surface-container-lowest/90 via-dark-surface-container-lowest/45 to-transparent" aria-hidden="true"></div>
+
+        <!-- Subtle Drifting Sakura Petals -->
+        <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+          <span class="petal-drift absolute top-4 left-[18%] w-3 h-2 rounded-full bg-sakura-glow/70"></span>
+          <span class="petal-drift absolute top-12 left-[52%] w-2.5 h-2 rounded-full bg-dark-primary/60" style="animation-delay: -3.5s;"></span>
+          <span class="petal-drift absolute top-0 left-[78%] w-3 h-2 rounded-full bg-sakura-glow/65" style="animation-delay: -7s;"></span>
+        </div>
+
+        <div class="relative z-10 max-w-[1200px] mx-auto w-full px-gutter-lg md:px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+          <!-- Left Column: Bold NIHON Display & Start Journey CTA -->
+          <div class="lg:col-span-6 flex flex-col items-start text-left gap-gutter-md relative">
+            <div class="inline-flex items-center gap-gutter-xs text-dark-secondary">
+              <span class="material-symbols-outlined text-lantern-amber text-title-md" aria-hidden="true">landscape</span>
+              <span class="text-body-md text-dark-on-surface" data-design-text-token="body-md">Journey to new frontiers. Journey to Japan.</span>
+            </div>
+
+            <div class="relative flex flex-col items-start">
+              <span aria-hidden="true" class="font-headline text-[88px] md:text-[120px] leading-none text-sakura-glow/25 select-none pointer-events-none -mb-10 md:-mb-14">日本</span>
+              <h1 class="relative font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface tracking-wider text-balance" data-design-text-token="display-lg">
+                NIHON
+              </h1>
+            </div>
+
+            <p class="font-body text-body-md text-dark-on-surface max-w-md text-pretty" data-design-text-token="body-md">
+              Away from the ordinary, discover Japan’s signature dishes, quiet mountain shrines, living history, and lantern-lit festivals.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#dishes" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-dark-primary text-dark-on-primary px-gutter-xl py-3.5 font-body text-label-lg transition-transform duration-state-change ease-state-change hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary active:scale-95">
+                <span data-design-text-token="label-lg">Start the Journey</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="#festivals" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-dark-outline-variant bg-dark-surface-container/80 text-dark-on-surface px-gutter-lg py-3.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary">
+                <span class="material-symbols-outlined text-lantern-amber text-title-md" aria-hidden="true">celebration</span>
+                <span data-design-text-token="label-lg">Matsuri Calendar</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Open to showcase the Traveler & Sunset Peak -->
+          <div class="lg:col-span-6 hidden lg:block" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- Section 1: Best Dishes -->
+      <section id="dishes" class="max-w-[1200px] mx-auto w-full px-gutter-lg md:px-page-margin py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-xl">
+            <span class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">CULINARY HERITAGE</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              Signature Dishes of Japan
+            </h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+              From eighteen-hour Fukuoka broth to quiet Kyoto tea rooms, filter by flavor or select any dish for its regional story.
+            </p>
+          </div>
+
+          <!-- Interactive Dish Filter Chips -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter dishes by category">
+            <!-- COMPONENT: chip-filter-selected -->
+            <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" data-dish-filter="all" onclick="filterDishes(&#39;all&#39;, this)" class="dish-chip inline-flex items-center gap-gutter-xs rounded-full px-gutter-md py-gutter-sm bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">All Dishes</span>
+            </button>
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-dish-filter="savory" onclick="filterDishes(&#39;savory&#39;, this)" class="dish-chip inline-flex items-center gap-gutter-xs rounded-full px-gutter-md py-gutter-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container-highest font-body text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Savory Bowls</span>
+            </button>
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" data-dish-filter="craft" onclick="filterDishes(&#39;craft&#39;, this)" class="dish-chip inline-flex items-center gap-gutter-xs rounded-full px-gutter-md py-gutter-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container-highest font-body text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Edomae &amp; Tea</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3-Column Dish Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Dish 1: Ramen -->
+          <!-- COMPONENT: card-interactive-2 -->
+          <article role="button" tabindex="0" data-dish-category="savory" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" onclick="openDetailModal(&#39;ramen&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openDetailModal(&#39;ramen&#39;);}" class="dish-card flex flex-col overflow-hidden rounded-md bg-dark-surface-container border border-dark-outline-variant cursor-pointer transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzHO0FUbTIpS7nzqKLmSzWwNOp4V6yXgc5-W9Yd0U62v7RZSymH1qAIY2QHdFadkquGo9rsSDYnIWpQ8p2a4h88HYCQPGHX6nAypPNUpqUrFCuZx2quYcJnLQEE_bVr4vZLFPyFi8-dKCRH8h27vDqPTUUK_3CUqPsq1_ly0skVN8r44w-PTSowsLmOujkLPiFhW75mt4PpeqREvNFiv6U1yjKlJSoKnMoY7SEkUW6lux8sw" alt="Steaming bowl of Hakata tonkotsu ramen" class="w-full h-52 object-cover" data-stitch-original-src="0821d806945f57f7===../../images/dish_ramen.jpg">
+            <div class="p-gutter-lg flex flex-col justify-between flex-1 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">FUKUOKA • SAVORY</span>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Hakata Tonkotsu Ramen</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Rich pork-bone broth simmered for eighteen hours with springy thin noodles, charred chashu, and soft-boiled ajitama.
+                </p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant/40">
+                <span class="text-label-lg text-dark-primary" data-design-text-token="label-lg">Read Dish Notes</span>
+                <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">arrow_forward</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dish 2: Sushi -->
+          <article role="button" tabindex="0" data-dish-category="craft" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" onclick="openDetailModal(&#39;sushi&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openDetailModal(&#39;sushi&#39;);}" class="dish-card flex flex-col overflow-hidden rounded-md bg-dark-surface-container border border-dark-outline-variant cursor-pointer transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYguW71q9RwjVklQ0aK58UQ8B1Oz9J3aAXYJXSjZvLuZ-kQ21HFjxCX96nkoFDqwwC9-FZxofN_-SEmZYDqKQnyTaukrHIw_93IaTiuUnYg9a7aiBzytw4eOrjwKP2fTPEygC7ySVXyZAXjysHEL9ECGGhyosWysUPyEojuGfPE4csQIDQtd3pAlfqGbCB30ZlywVR9qq6f46Gmi5NTUun3phyzI-AFmf2vTGF25l-Ot_TyA" alt="Wooden board of Edomae nigiri sushi" class="w-full h-52 object-cover" data-stitch-original-src="868ebac09f82dcb1===../../images/dish_sushi.jpg">
+            <div class="p-gutter-lg flex flex-col justify-between flex-1 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">TOKYO • EDOMAE</span>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Edomae Nigiri Sushi</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Seasoned red-vinegar shari paired with aged otoro, Toyosu sea bream, and sweet layered tamagoyaki.
+                </p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant/40">
+                <span class="text-label-lg text-dark-primary" data-design-text-token="label-lg">Read Dish Notes</span>
+                <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">arrow_forward</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dish 3: Matcha & Wagashi -->
+          <article role="button" tabindex="0" data-dish-category="craft" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" onclick="openDetailModal(&#39;matcha&#39;)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();openDetailModal(&#39;matcha&#39;);}" class="dish-card flex flex-col overflow-hidden rounded-md bg-dark-surface-container border border-dark-outline-variant cursor-pointer transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAE_dXuux7g_4HbbdEm0AsPxK4G6eQnW-JjDgM_hmxwqKbPCKeRB8FYdwUUbkEZ8kcak3_SyxlpB8oG_n8KshxtK9Y6dF7XbXcjmstAcxneqNyztlkqxCES-PnmpVNPNALC5NIe0Dhx6798KH37aKiTk8b868quntUXG7jH4mvTl5Kqk5xXMzKkcG-JQJpYiJCD24FmtOs7zCmxRRgzzcRLw76sp0LbvmwLalzdnoLKW1IZHQ" alt="Ceremonial Uji matcha bowl and sakura wagashi sweets" class="w-full h-52 object-cover" data-stitch-original-src="711ccc329ae0c60a===../../images/dish_matcha.jpg">
+            <div class="p-gutter-lg flex flex-col justify-between flex-1 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">UJI, KYOTO • TEA</span>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Uji Matcha &amp; Wagashi</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Stone-milled shade-grown green tea whisked to a jade crema beside seasonal sakura-petal confections.
+                </p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant/40">
+                <span class="text-label-lg text-dark-primary" data-design-text-token="label-lg">Read Dish Notes</span>
+                <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">arrow_forward</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Tourism & Iconic Destinations -->
+      <section id="tourism" class="bg-dark-surface-container-low border-y border-dark-outline-variant/40 py-section">
+        <div class="max-w-[1200px] mx-auto w-full px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-xl">
+              <span class="text-label-sm text-dark-secondary" data-design-text-token="label-sm">DESTINATIONS &amp; TOURISM</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+                Where Dusk Meets Wonder
+              </h2>
+            </div>
+
+            <!-- Interactive Region Tabs -->
+            <div role="tablist" aria-label="Japanese tourism regions" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant w-fit">
+              <button role="tab" id="tab-kyoto" aria-selected="true" aria-controls="panel-kyoto" tabindex="0" onclick="selectRegion(&#39;kyoto&#39;, this)" class="region-tab rounded-full px-gutter-md py-gutter-sm font-body text-label-lg bg-dark-primary text-dark-on-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Kyoto</span>
+              </button>
+              <button role="tab" id="tab-tokyo" aria-selected="false" aria-controls="panel-tokyo" tabindex="-1" onclick="selectRegion(&#39;tokyo&#39;, this)" class="region-tab rounded-full px-gutter-md py-gutter-sm font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Tokyo</span>
+              </button>
+              <button role="tab" id="tab-hokkaido" aria-selected="false" aria-controls="panel-hokkaido" tabindex="-1" onclick="selectRegion(&#39;hokkaido&#39;, this)" class="region-tab rounded-full px-gutter-md py-gutter-sm font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Hokkaido</span>
+              </button>
+              <button role="tab" id="tab-okinawa" aria-selected="false" aria-controls="panel-okinawa" tabindex="-1" onclick="selectRegion(&#39;okinawa&#39;, this)" class="region-tab rounded-full px-gutter-md py-gutter-sm font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Okinawa</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 overflow-hidden rounded-lg border border-dark-outline-variant bg-dark-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBx6PYmV_vX8GmZYFUW7ZWg36B_t53x6Fs4X39hE8PG20RbbmbOOpnBlq1O2QM0rgCjr5XsZQ0d5QRYB6sy2bkFMKAFiDmuejhtz8leurb8eFWynptRm092YaW87C9-h_27awIgb-PNkOkOeogFN0GDQqm2gTRyCvC9i7667uC4WWF0bevOBoIAjD0RRMwRo9_dCo7gsTNXs2BE30N1PwE9MEVf7UbM-5DDPqaYLeNlBS_TorYThQ" alt="Twilight illustration of vermilion torii gates and glowing stone lanterns in Kyoto" class="w-full h-80 md:h-[380px] object-cover" data-stitch-original-src="04b82103bd589b9b===../../images/tourism_kyoto.jpg">
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+              <!-- Panel Kyoto (Visible by default) -->
+              <div role="tabpanel" id="panel-kyoto" aria-labelledby="tab-kyoto" class="region-panel flex flex-col gap-gutter-md">
+                <span class="text-label-sm text-lantern-amber tabular-nums" data-design-text-token="label-sm">35.0116° N • ANCIENT CAPITAL</span>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Kyoto &amp; Fushimi Inari</h3>
+                <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                  Thousands of vermilion torii gates wind up Mount Inari while wooden machiya townhouses in Gion glow softly with paper lanterns at dusk.
+                </p>
+                <div class="grid grid-cols-2 gap-gutter-md pt-gutter-xs">
+                  <div class="rounded-md bg-dark-surface-container p-gutter-md border border-dark-outline-variant/60">
+                    <span class="text-label-sm text-dark-secondary block" data-design-text-token="label-sm">BEST SEASON</span>
+                    <span class="text-title-md text-dark-on-surface" data-design-text-token="title-md">Late March &amp; Nov</span>
+                  </div>
+                  <div class="rounded-md bg-dark-surface-container p-gutter-md border border-dark-outline-variant/60">
+                    <span class="text-label-sm text-dark-secondary block" data-design-text-token="label-sm">SHINKANSEN</span>
+                    <span class="text-title-md text-dark-on-surface tabular-nums" data-design-text-token="title-md">2h 15m from Tokyo</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel Tokyo (Hidden by default) -->
+              <div role="tabpanel" id="panel-tokyo" aria-labelledby="tab-tokyo" hidden class="region-panel flex flex-col gap-gutter-md">
+                <span class="text-label-sm text-lantern-amber tabular-nums" data-design-text-token="label-sm">35.6762° N • NEON &amp; SHRINES</span>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Tokyo &amp; Asakusa</h3>
+                <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                  Centuries-old Senso-ji lantern gates stand minutes from Yanaka’s quiet craft lanes, Meiji forest paths, and Shibuya’s twilight skyline.
+                </p>
+                <div class="grid grid-cols-2 gap-gutter-md pt-gutter-xs">
+                  <div class="rounded-md bg-dark-surface-container p-gutter-md border border-dark-outline-variant/60">
+                    <span class="text-label-sm text-dark-secondary block" data-design-text-token="label-sm">BEST SEASON</span>
+                    <span class="text-title-md text-dark-on-surface" data-design-text-token="title-md">April &amp; October</span>
+                  </div>
+                  <div class="rounded-md bg-dark-surface-container p-gutter-md border border-dark-outline-variant/60">
+                    <span class="text-label-sm text-dark-secondary block" data-design-text-token="label-sm">TRANSIT</span>
+                    <span class="text-title-md text-dark-on-surface" data-design-text-token="title-md">Yamanote Loop</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel Hokkaido (Hidden by default) -->
+              <div role="tabpanel" id="panel-hokkaido" aria-labelledby="tab-hokkaido" hidden class="region-panel flex flex-col gap-gutter-md">
+                <span class="text-label-sm text-lantern-amber tabular-nums" data-design-text-token="label-sm">43.0618° N • NORTHERN WILDS</span>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Hokkaido &amp; Otaru Canal</h3>
+                <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                  Volcanic hot-spring valleys, lavender meadows in Furano, and gas-lit stone warehouses along Otaru’s snow-dusted canal.
+                </p>
+                <div class="grid grid-cols-2 gap-gutter-md pt-gutter-xs">
+                  <div class="rounded-md bg-dark-surface-container p-gutter-md border border-dark-outline-variant/60">
+                    <span class="text-label-sm text-dark-secondary block" data-design-text-token="label-sm">BEST SEASON</span>
+                    <span class="text-title-md text-dark-on-surface" data-design-text-token="title-md">Feb Snow &amp; July</span>
+                  </div>
+                  <div class="rounded-md bg-dark-surface-container p-gutter-md border border-dark-outline-variant/60">
+                    <span class="text-label-sm text-dark-secondary block" data-design-text-token="label-sm">SPECIALTY</span>
+                    <span class="text-title-md text-dark-on-surface" data-design-text-token="title-md">Onsen &amp; Seafood</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel Okinawa (Hidden by default) -->
+              <div role="tabpanel" id="panel-okinawa" aria-labelledby="tab-okinawa" hidden class="region-panel flex flex-col gap-gutter-md">
+                <span class="text-label-sm text-lantern-amber tabular-nums" data-design-text-token="label-sm">26.2124° N • RYUKYU ISLANDS</span>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Okinawa &amp; Ishigaki</h3>
+                <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                  Subtropical coral reefs, Ryukyu limestone castles, and slow island evenings accompanied by sanshin three-string melodies.
+                </p>
+                <div class="grid grid-cols-2 gap-gutter-md pt-gutter-xs">
+                  <div class="rounded-md bg-dark-surface-container p-gutter-md border border-dark-outline-variant/60">
+                    <span class="text-label-sm text-dark-secondary block" data-design-text-token="label-sm">BEST SEASON</span>
+                    <span class="text-title-md text-dark-on-surface" data-design-text-token="title-md">May &amp; Sept–Oct</span>
+                  </div>
+                  <div class="rounded-md bg-dark-surface-container p-gutter-md border border-dark-outline-variant/60">
+                    <span class="text-label-sm text-dark-secondary block" data-design-text-token="label-sm">HERITAGE</span>
+                    <span class="text-title-md text-dark-on-surface" data-design-text-token="title-md">Ryukyu Kingdom</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: History & People -->
+      <section id="history" class="max-w-[1200px] mx-auto w-full px-gutter-lg md:px-page-margin py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">HISTORY &amp; PEOPLE</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+            Eras Shaped by Craft &amp; Community
+          </h2>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Select a historical chapter to explore how Japan’s society, daily rituals, and artisans evolved across the centuries.
+          </p>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+          <div role="tablist" aria-label="Japanese historical eras" class="inline-flex flex-wrap items-center gap-gutter-sm p-gutter-xs rounded-full bg-dark-surface-container-low border border-dark-outline-variant w-fit">
+            <button role="tab" id="tab-heian" aria-selected="true" aria-controls="panel-heian" tabindex="0" onclick="selectEra(&#39;heian&#39;, this)" class="era-tab rounded-full px-gutter-lg py-gutter-sm font-body text-label-lg bg-dark-primary text-dark-on-primary transition-colors duration-state-change ease-state-change tabular-nums">
+              <span data-design-text-token="label-lg">Heian (794–1185)</span>
+            </button>
+            <button role="tab" id="tab-edo" aria-selected="false" aria-controls="panel-edo" tabindex="-1" onclick="selectEra(&#39;edo&#39;, this)" class="era-tab rounded-full px-gutter-lg py-gutter-sm font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change tabular-nums">
+              <span data-design-text-token="label-lg">Edo (1603–1868)</span>
+            </button>
+            <button role="tab" id="tab-meiji" aria-selected="false" aria-controls="panel-meiji" tabindex="-1" onclick="selectEra(&#39;meiji&#39;, this)" class="era-tab rounded-full px-gutter-lg py-gutter-sm font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change tabular-nums">
+              <span data-design-text-token="label-lg">Meiji (1868–1912)</span>
+            </button>
+            <button role="tab" id="tab-modern" aria-selected="false" aria-controls="panel-modern" tabindex="-1" onclick="selectEra(&#39;modern&#39;, this)" class="era-tab rounded-full px-gutter-lg py-gutter-sm font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change tabular-nums">
+              <span data-design-text-token="label-lg">Modern (1945–Now)</span>
+            </button>
+          </div>
+
+          <!-- Era Panel: Heian -->
+          <div role="tabpanel" id="panel-heian" aria-labelledby="tab-heian" class="era-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-lg rounded-md bg-dark-surface-container p-gutter-xl border border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">KYOTO IMPERIAL COURT • 794–1185</span>
+              <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Birth of Classical Aesthetics</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                With the capital moved to Heian-kyo, courtly life turned inward toward poetry, seasonal sensibility (mono no aware), and the invention of phonetic kana script.
+              </p>
+            </div>
+            <div class="flex flex-col gap-gutter-sm rounded-md bg-dark-surface-container-high p-gutter-lg border border-dark-outline-variant/60">
+              <span class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">THE PEOPLE &amp; SPIRIT</span>
+              <h4 class="font-body text-title-md text-dark-on-surface" data-design-text-token="title-md">Murasaki Shikibu &amp; Court Poets</h4>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Women of the court authored foundational world literature—including The Tale of Genji—shaping how Japanese culture still notices fleeting blossoms and twilight light.
+              </p>
+            </div>
+          </div>
+
+          <!-- Era Panel: Edo -->
+          <div role="tabpanel" id="panel-edo" aria-labelledby="tab-edo" hidden class="era-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-lg rounded-md bg-dark-surface-container p-gutter-xl border border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">TOKUGAWA PEACE • 1603–1868</span>
+              <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Two Centuries of Urban Craft</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Over 260 years of peace allowed Edo (modern Tokyo) to flourish into one of the world’s largest cities, birthing kabuki theater, ukiyo-e woodblock prints, and street sushi stalls.
+              </p>
+            </div>
+            <div class="flex flex-col gap-gutter-sm rounded-md bg-dark-surface-container-high p-gutter-lg border border-dark-outline-variant/60">
+              <span class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">THE PEOPLE &amp; SPIRIT</span>
+              <h4 class="font-body text-title-md text-dark-on-surface" data-design-text-token="title-md">Shokunin Artisans &amp; Omotenashi</h4>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Neighborhood craftspeople perfected lifelong mastery (shokunin), while tea houses and inns along the Tokaido road refined selfless hospitality.
+              </p>
+            </div>
+          </div>
+
+          <!-- Era Panel: Meiji -->
+          <div role="tabpanel" id="panel-meiji" aria-labelledby="tab-meiji" hidden class="era-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-lg rounded-md bg-dark-surface-container p-gutter-xl border border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">RAPID TRANSFORMATION • 1868–1912</span>
+              <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Railways, Brick &amp; Heritage</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Japan opened its ports and built its first railways within decades, blending Western engineering with traditional timber joinery and civic pride.
+              </p>
+            </div>
+            <div class="flex flex-col gap-gutter-sm rounded-md bg-dark-surface-container-high p-gutter-lg border border-dark-outline-variant/60">
+              <span class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">THE PEOPLE &amp; SPIRIT</span>
+              <h4 class="font-body text-title-md text-dark-on-surface" data-design-text-token="title-md">Scholars &amp; Bridge Builders</h4>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Educators, novelists like Natsume Soseki, and regional weavers navigated rapid change while preserving local dialects and festivals.
+              </p>
+            </div>
+          </div>
+
+          <!-- Era Panel: Modern -->
+          <div role="tabpanel" id="panel-modern" aria-labelledby="tab-modern" hidden class="era-panel grid grid-cols-1 md:grid-cols-2 gap-gutter-lg rounded-md bg-dark-surface-container p-gutter-xl border border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">CONTEMPORARY JAPAN • 1945–NOW</span>
+              <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Precision Meets Living Ritual</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                From the 1964 Shinkansen bullet train to Studio Ghibli and modern architecture, contemporary Japan pairs quiet civic care with global creativity.
+              </p>
+            </div>
+            <div class="flex flex-col gap-gutter-sm rounded-md bg-dark-surface-container-high p-gutter-lg border border-dark-outline-variant/60">
+              <span class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">THE PEOPLE &amp; SPIRIT</span>
+              <h4 class="font-body text-title-md text-dark-on-surface" data-design-text-token="title-md">Harmony in Daily Detail</h4>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Whether tending a neighborhood shrine or designing minimalist ceramics, modern life honors wa—quiet consideration for shared space.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Festivals (Matsuri) -->
+      <section id="festivals" class="bg-dark-surface-container-low border-t border-dark-outline-variant/40 py-section">
+        <div class="max-w-[1200px] mx-auto w-full px-gutter-lg md:px-page-margin flex flex-col gap-gutter-xl">
+          <!-- Featured Festival Banner -->
+          <div class="relative overflow-hidden rounded-lg border border-dark-outline-variant min-h-[280px] flex items-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrComZWKR6T1muQGzLVkQ2RO3n7o5RZHNWywgxqUNIr8TyL9sLpXzz-uuKE-8-3wPR6tUESQptVQdHDoaPOyimc84Khr2WPnkcOXv6yQuYFo4HLIYUhBUF_dCrvtOd2Syl78w1HVox_p31CGchPbiDjU7_xixVr9TuVp6dfjCckA8tVF1YEYItTNfVZsCIIEbFyGUSVQbAPyjhw59o1cC5j11WUQUR2dOs0GyNwNhh9-Ja8Yb6Zs3wHj9fs" alt="Japanese summer matsuri festival with glowing paper lanterns and fireworks" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="f225294666580823===../../images/festival_matsuri.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest/95 via-dark-surface-container-lowest/85 to-dark-surface-container-lowest/40" aria-hidden="true"></div>
+            <div class="relative z-10 p-gutter-xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg w-full">
+              <div class="flex flex-col gap-gutter-xs max-w-xl">
+                <span class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">FESTIVALS &amp; MATSURI</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+                  Lanterns, Floats &amp; Four Seasons
+                </h2>
+              </div>
+
+              <!-- Season Filter Chips -->
+              <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter festivals by season">
+                <button type="button" data-season-filter="all" aria-pressed="true" onclick="filterFestivals(&#39;all&#39;, this)" class="festival-chip rounded-full px-gutter-md py-gutter-sm bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">All Seasons</span>
+                </button>
+                <button type="button" data-season-filter="spring" aria-pressed="false" onclick="filterFestivals(&#39;spring&#39;, this)" class="festival-chip rounded-full px-gutter-md py-gutter-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container-highest font-body text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Spring</span>
+                </button>
+                <button type="button" data-season-filter="summer" aria-pressed="false" onclick="filterFestivals(&#39;summer&#39;, this)" class="festival-chip rounded-full px-gutter-md py-gutter-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container-highest font-body text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Summer</span>
+                </button>
+                <button type="button" data-season-filter="winter" aria-pressed="false" onclick="filterFestivals(&#39;winter&#39;, this)" class="festival-chip rounded-full px-gutter-md py-gutter-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container-highest font-body text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Winter</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Festival Cards Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-action -->
+            <article data-festival-season="spring" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="festival-card flex flex-col justify-between rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">MARCH–APRIL • NATIONWIDE</span>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Sakura Hanami</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Evening yozakura picnics beneath illuminated cherry blossoms along Kyoto’s Philosopher’s Path and Tokyo’s Meguro River.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant/40">
+                <button type="button" onclick="openDetailModal(&#39;hanami&#39;)" class="inline-flex items-center gap-gutter-xs text-label-lg text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">View Festival Guide</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <article data-festival-season="summer" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="festival-card flex flex-col justify-between rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="text-label-sm text-lantern-amber tabular-nums" data-design-text-token="label-sm">JULY • KYOTO</span>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Gion Matsuri</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Towering 25-meter wooden yamaboko floats draped in silk tapestries glide through lantern-lit streets to rhythmic flute music.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant/40">
+                <button type="button" onclick="openDetailModal(&#39;gion&#39;)" class="inline-flex items-center gap-gutter-xs text-label-lg text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">View Festival Guide</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <article data-festival-season="winter" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="festival-card flex flex-col justify-between rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-lg gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">FEBRUARY • HOKKAIDO</span>
+                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Sapporo Snow Festival</h3>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Monumental ice sculptures glow in violet and amber light along Odori Park while stalls serve steaming corn butter ramen.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-dark-outline-variant/40">
+                <button type="button" onclick="openDetailModal(&#39;sapporo&#39;)" class="inline-flex items-center gap-gutter-xs text-label-lg text-dark-primary hover:underline">
+                  <span data-design-text-token="label-lg">View Festival Guide</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-dark-outline-variant/40 bg-dark-surface-container-lowest py-gutter-xl">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg md:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">NIHON</span>
+          <span class="text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Twilight Sakura Cultural Guide</span>
+        </div>
+        <a href="#hero" class="inline-flex items-center gap-gutter-xs text-label-lg text-dark-primary hover:underline">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
+          <span data-design-text-token="label-lg">Back to Top</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Detail Modal -->
+  <div id="detail-modal" class="hidden fixed inset-0 z-50 items-center justify-center p-gutter-lg bg-dark-surface-container-lowest/85" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="w-full max-w-lg rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="modal-eyebrow" class="text-label-sm text-lantern-amber" data-design-text-token="label-sm">DETAILS</span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Title</h3>
+        </div>
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close dialog" onclick="closeDetailModal()" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline-variant bg-dark-surface-container-high text-dark-on-surface transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-highest focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="modal-body" class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md"></p>
+      <div class="rounded-md bg-dark-surface-container-high p-gutter-md border border-dark-outline-variant/60">
+        <span class="text-label-sm text-dark-secondary block mb-gutter-xs" data-design-text-token="label-sm">LOCAL INSIGHT</span>
+        <p id="modal-tip" class="font-body text-body-md text-dark-on-surface text-pretty" data-design-text-token="body-md"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DETAIL_DATA = {
+      ramen: {
+        eyebrow: 'FUKUOKA • SAVORY BOWLS',
+        title: 'Hakata Tonkotsu Ramen',
+        body: 'Born in Fukuoka’s yatai street stalls, tonkotsu broth is boiled at a rolling simmer until marrow collagen turns it creamy and velvety without a drop of dairy.',
+        tip: 'Ask for "katame" (firm noodles) and order "kaedama" for a fresh refill of noodles while your broth is still piping hot.'
+      },
+      sushi: {
+        eyebrow: 'TOKYO • EDOMAE CRAFT',
+        title: 'Edomae Nigiri Sushi',
+        body: 'Originally fast-food street bites in 1820s Edo, Edomae sushi relies on curing, marinating, and aging fish so every piece pairs harmoniously with warm vinegar rice.',
+        tip: 'Dip only the fish side lightly in soy sauce—never soak the rice—and eat nigiri in a single bite.'
+      },
+      matcha: {
+        eyebrow: 'UJI, KYOTO • TEA CEREMONY',
+        title: 'Uji Matcha & Wagashi',
+        body: 'Shade-grown for three weeks before harvest, Uji tencha leaves are stone-ground into vibrant powder and whisked with a bamboo chasen in a seasonal ceramic bowl.',
+        tip: 'Enjoy the sweet wagashi confection first so its delicate red-bean sweetness balances the umami bitterness of the matcha.'
+      },
+      hanami: {
+        eyebrow: 'SPRING • MARCH TO APRIL',
+        title: 'Sakura Hanami',
+        body: 'Communities gather beneath blooming Somei Yoshino trees to celebrate renewal. As twilight falls, paper lanterns illuminate blossoms in soft pink and indigo.',
+        tip: 'Bring a compact mat, remove shoes before stepping onto it, and pack out all litter to keep park grounds spotless.'
+      },
+      gion: {
+        eyebrow: 'SUMMER • JULY 1–31',
+        title: 'Gion Matsuri',
+        body: 'First held in 869 CE as a purification ritual, Kyoto’s grandest festival culminates in the Yamaboko Junko procession of towering, nail-free wooden floats.',
+        tip: 'Visit during Yoiyama evenings (July 14–16) when streets close to cars and historic merchant homes display heirloom folding screens.'
+      },
+      sapporo: {
+        eyebrow: 'WINTER • EARLY FEBRUARY',
+        title: 'Sapporo Snow Festival',
+        body: 'What began in 1950 with six snow statues built by local students now draws millions to Odori Park’s illuminated ice palaces and Susukino’s ice-carving avenues.',
+        tip: 'Wear gripped winter boots—sidewalks glaze over after sunset—and warm up with a bowl of miso butter corn ramen nearby.'
+      }
+    };
+
+    function filterDishes(category, activeBtn) {
+      document.querySelectorAll('.dish-chip').forEach((btn) => {
+        const isSelected = btn === activeBtn;
+        btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+        btn.className = isSelected
+          ? 'dish-chip inline-flex items-center gap-gutter-xs rounded-full px-gutter-md py-gutter-sm bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change'
+          : 'dish-chip inline-flex items-center gap-gutter-xs rounded-full px-gutter-md py-gutter-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container-highest font-body text-label-lg transition-colors duration-state-change ease-state-change';
+      });
+      document.querySelectorAll('.dish-card').forEach((card) => {
+        const show = category === 'all' || card.dataset.dishCategory === category;
+        card.classList.toggle('hidden', !show);
+      });
+    }
+
+    function filterFestivals(season, activeBtn) {
+      document.querySelectorAll('.festival-chip').forEach((btn) => {
+        const isSelected = btn === activeBtn;
+        btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+        btn.className = isSelected
+          ? 'festival-chip rounded-full px-gutter-md py-gutter-sm bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change'
+          : 'festival-chip rounded-full px-gutter-md py-gutter-sm bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container-highest font-body text-label-lg transition-colors duration-state-change ease-state-change';
+      });
+      document.querySelectorAll('.festival-card').forEach((card) => {
+        const show = season === 'all' || card.dataset.festivalSeason === season;
+        card.classList.toggle('hidden', !show);
+      });
+    }
+
+    function selectRegion(region, activeTab) {
+      document.querySelectorAll('.region-tab').forEach((tab) => {
+        const isSelected = tab === activeTab;
+        tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+        tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+        tab.className = isSelected
+          ? 'region-tab rounded-full px-gutter-md py-gutter-sm font-body text-label-lg bg-dark-primary text-dark-on-primary transition-colors duration-state-change ease-state-change'
+          : 'region-tab rounded-full px-gutter-md py-gutter-sm font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change';
+      });
+      document.querySelectorAll('.region-panel').forEach((panel) => {
+        panel.hidden = panel.id !== 'panel-' + region;
+      });
+    }
+
+    function selectEra(era, activeTab) {
+      document.querySelectorAll('.era-tab').forEach((tab) => {
+        const isSelected = tab === activeTab;
+        tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+        tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+        tab.className = isSelected
+          ? 'era-tab rounded-full px-gutter-lg py-gutter-sm font-body text-label-lg bg-dark-primary text-dark-on-primary transition-colors duration-state-change ease-state-change tabular-nums'
+          : 'era-tab rounded-full px-gutter-lg py-gutter-sm font-body text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change tabular-nums';
+      });
+      document.querySelectorAll('.era-panel').forEach((panel) => {
+        panel.hidden = panel.id !== 'panel-' + era;
+      });
+    }
+
+    function openDetailModal(key) {
+      const item = DETAIL_DATA[key];
+      if (!item) return;
+      document.getElementById('modal-eyebrow').textContent = item.eyebrow;
+      document.getElementById('modal-title').textContent = item.title;
+      document.getElementById('modal-body').textContent = item.body;
+      document.getElementById('modal-tip').textContent = item.tip;
+      const modal = document.getElementById('detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function openPlannerModal() {
+      document.getElementById('modal-eyebrow').textContent = 'SEASONAL GUIDE • FOUR CHAPTERS';
+      document.getElementById('modal-title').textContent = 'When to Visit Japan';
+      document.getElementById('modal-body').textContent = 'Spring (late March–April) brings sakura blossoms; Summer (July–August) lights up with matsuri lanterns and fireworks; Autumn (November) turns Kyoto maple forests crimson; Winter (January–February) offers Hokkaido powder snow and steaming onsen baths.';
+      document.getElementById('modal-tip').textContent = 'Book Shinkansen seats and Kyoto ryokan stays 2–3 months ahead for cherry blossom and autumn foliage weeks.';
+      const modal = document.getElementById('detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDetailModal() {
+      const modal = document.getElementById('detail-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  </script>
+
+
+</body></html>
